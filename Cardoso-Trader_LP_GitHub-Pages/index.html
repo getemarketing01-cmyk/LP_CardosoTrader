@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardoso Trader</title>
+<meta name="claude:search" content="Landing page do Cardoso Trader, educação em trading. Hero com a aula gratuita para iniciantes tocando na própria página, plataforma de membros, live diária no TikTok e loja de e-books com carrinho e finalização da compra pelo WhatsApp. Visual escuro, limpo, com dourado metálico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0A0A0B;--s1:#111113;--s2:#17171A;--ink:#F4F2EE;--mute:rgba(244,242,238,.56);--faint:rgba(244,242,238,.1);--gold:#D9BC7C;
+ --gg:linear-gradient(100deg,#8C6A2E 0%,#D4B57A 25%,#FBEBC0 45%,#C9A35E 65%,#87612A 85%,#D4B57A 100%);--btn:linear-gradient(180deg,#E6C987,#A57D3B)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;background:url(img/noise.png);background-size:256px;opacity:.045;mix-blend-mode:overlay;pointer-events:none;z-index:50}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;font-weight:700;margin:0;letter-spacing:-.02em}
+p{margin:0}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.w{max-width:1160px;margin:0 auto;padding-inline:max(5vw,18px)}
+.g{background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--btn);color:#15120C;font-weight:600;font-size:15px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.btn:hover{filter:brightness(1.07)}
+.ghost{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 6px;color:var(--ink);font-weight:500;font-size:15px}
+.ghost:hover{color:var(--gold)}
+.eb{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+section{padding-block:clamp(72px,10vw,128px)}
+.hd{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:40px}
+.hd h2{font-size:clamp(30px,4vw,44px);line-height:1.08;margin-top:12px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(10,10,11,.75);backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--faint)}
+nav .w{display:flex;align-items:center;gap:32px;height:64px}
+nav img{height:32px}
+nav .lk{display:flex;gap:28px;margin-left:auto;font-size:14px;color:var(--mute)}
+nav .lk a:hover{color:var(--ink)}
+#cartBtn{position:relative;width:44px;height:44px;border-radius:999px;display:grid;place-items:center;border:1px solid var(--faint)}
+#cartBtn svg{width:20px;height:20px;stroke:var(--ink)}
+#cartN{position:absolute;top:-3px;right:-3px;min-width:18px;height:18px;border-radius:9px;background:var(--gold);color:#15120C;font-size:11px;font-weight:700;display:grid;place-items:center;padding:0 4px}
+#cartN:empty{display:none}
+@media(max-width:760px){nav .lk{display:none}#cartBtn{margin-left:auto}}
+/* hero */
+#hero{position:relative;padding-block:clamp(56px,8vw,96px) clamp(64px,9vw,112px);text-align:center;overflow:hidden}
+#hero::before{content:"";position:absolute;left:50%;top:-180px;width:1300px;height:900px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(180,141,70,.26),transparent);pointer-events:none}
+#hero h1{position:relative;font-size:clamp(40px,6.4vw,76px);line-height:1.02;max-width:14ch;margin:18px auto 0}
+#hero .sub{position:relative;color:var(--mute);font-size:clamp(16px,1.7vw,19px);margin:20px auto 0;max-width:46ch}
+.pw{position:relative;margin:clamp(36px,5vw,56px) auto 0;max-width:1040px}
+.pw::after{content:"";position:absolute;inset:8% 6% -6%;background:radial-gradient(closest-side,rgba(180,141,70,.35),transparent);filter:blur(40px);z-index:-1}
+.frame{position:relative;height:0;padding-bottom:calc(56.25% + 62px);border-radius:18px;overflow:hidden;background:#050506;box-shadow:0 0 0 1px rgba(227,196,126,.22),0 40px 100px rgba(0,0,0,.6)}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;margin-top:22px;font-size:14px;color:var(--mute)}
+.meta b{color:var(--ink);font-weight:600}
+/* stats strip */
+.strip{border-block:1px solid var(--faint)}
+.strip .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.strip div{padding:28px 0;text-align:center}
+.strip div+div{border-left:1px solid var(--faint)}
+.strip b{display:block;font-family:Montserrat;font-size:clamp(22px,3vw,30px);font-weight:700}
+.strip span{font-size:13px;color:var(--mute)}
+/* platform bento */
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tile{background:var(--s1);border:1px solid var(--faint);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:6px;min-height:170px}
+.tile svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:auto}
+.tile h3{font-size:17px;margin-top:28px}
+.tile p{font-size:14px;color:var(--mute)}
+.tile.live{grid-column:span 2;grid-row:span 2;position:relative;overflow:hidden;justify-content:flex-end;
+ background:radial-gradient(500px 360px at 85% 10%,rgba(180,141,70,.3),transparent 70%),var(--s1)}
+.tile.live .big{font-family:Montserrat;font-weight:700;font-size:clamp(72px,11vw,148px);line-height:.9;letter-spacing:-.04em;margin-bottom:auto}
+.tile.live h3{font-size:22px}
+.dot{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin-bottom:18px}
+.dot i{width:8px;height:8px;border-radius:50%;background:#E46A6A;box-shadow:0 0 0 4px rgba(228,106,106,.18)}
+.tile.cta{justify-content:space-between;background:var(--s2)}
+@media(max-width:860px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.tile.live{grid-row:auto}.tile:last-child{grid-column:span 2}}
+.tile.lnk:hover{border-color:rgba(217,188,124,.4)}
+@media(max-width:520px){.bento{gap:10px}.tile{min-height:140px;padding:20px}.tile h3{font-size:15px;margin-top:20px}.tile.live{min-height:240px}}
+/* store */
+#ebooks{background:var(--s1);border-top:1px solid var(--faint)}
+.combo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding:22px 26px;border-radius:18px;margin-bottom:28px;
+ background:linear-gradient(100deg,rgba(180,141,70,.16),rgba(180,141,70,.04));border:1px solid rgba(217,188,124,.3)}
+.combo h3{font-size:19px}.combo p{color:var(--mute);font-size:14px;margin-top:2px}
+.combo .r{display:flex;align-items:center;gap:20px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.grid{grid-template-columns:minmax(0,1fr)}}
+.pd .im{display:block;width:100%;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#0C0C0E;box-shadow:0 0 0 1px var(--faint)}
+.pd .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.pd .im img.pt{object-fit:contain;padding:10px 0;background:radial-gradient(circle,#1d1c20,#0c0c0e)}
+.pd .im:hover img{transform:scale(1.03)}
+.pd .row{display:flex;align-items:start;justify-content:space-between;gap:12px;margin-top:16px}
+.pd h3{font-size:16px;line-height:1.3}
+.pd .mt{font-size:13px;color:var(--mute);margin-top:2px}
+.pr{font-family:Montserrat;font-weight:700;font-size:16px;white-space:nowrap}
+.add{margin-top:14px;width:100%;min-height:44px;border-radius:999px;border:1px solid var(--faint);font-size:14px;font-weight:500}
+.add:hover{border-color:rgba(217,188,124,.5)}
+.add.on{background:rgba(217,188,124,.12);border-color:rgba(217,188,124,.4);color:var(--gold)}
+/* modal + drawer */
+.ov{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.62);backdrop-filter:blur(3px);display:none}.ov.on{display:block}
+#dlg{position:fixed;z-index:41;left:50%;top:50%;transform:translate(-50%,-50%);width:min(820px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:var(--s1);border:1px solid var(--faint);border-radius:20px;display:none}
+#dlg.on{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#dlg .im{background:#0C0C0E;display:grid;place-items:center;padding:28px}
+#dlg .im img{border-radius:8px;max-height:400px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+#dlg .bd{padding:32px 28px 28px;display:flex;flex-direction:column;gap:12px}
+#dlg h3{font-size:26px;line-height:1.15}
+#dlg .ds{color:var(--mute);font-size:15px}
+#dlg ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px}
+#dlg li{display:flex;gap:10px}#dlg li::before{content:"";flex:none;width:5px;height:5px;margin-top:.6em;border-radius:50%;background:var(--gold)}
+#dlg .ft{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:auto;padding-top:18px;border-top:1px solid var(--faint)}
+#dlg .ft .pr{font-size:24px}
+.x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:999px;background:rgba(10,10,11,.7);border:1px solid var(--faint);font-size:16px;z-index:2}
+@media(max-width:700px){#dlg.on{grid-template-columns:minmax(0,1fr)}#dlg .im img{max-height:220px}}
+#drw{position:fixed;z-index:41;top:0;right:0;bottom:0;width:min(420px,100vw);background:var(--s1);border-left:1px solid var(--faint);transform:translateX(100%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+#drw.on{transform:none}
+#drw header{padding:22px 24px;border-bottom:1px solid var(--faint)}#drw header h3{font-size:20px}
+#ci{flex:1;overflow:auto;padding:8px 24px}
+.ci{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--faint)}
+.ci img{width:72px;aspect-ratio:16/10;object-fit:cover;border-radius:6px}
+.ci b{display:block;font-size:14px;font-weight:500;line-height:1.3}.ci span{font-size:13px;color:var(--mute)}
+.ci button{width:36px;height:36px;border-radius:999px;color:var(--mute)}.ci button:hover{color:var(--ink);background:var(--faint)}
+.empty{color:var(--mute);padding:48px 0;text-align:center;font-size:14px}
+#drw footer{padding:20px 24px 24px;border-top:1px solid var(--faint);display:grid;gap:14px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:var(--mute)}
+.tot b{font-family:Montserrat;font-size:24px;color:var(--ink)}
+.hint{font-size:13px;color:var(--gold)}.hint:empty{display:none}
+#nome{min-height:46px;border-radius:12px;border:1px solid var(--faint);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;padding:0 14px}
+.wa{width:100%;background:#25D366;color:#062611;box-shadow:none}
+.wa[aria-disabled=true]{opacity:.4;pointer-events:none}
+.note{font-size:12px;color:var(--mute);text-align:center}
+footer.f{padding:40px 0;border-top:1px solid var(--faint);font-size:13px;color:var(--mute)}
+footer.f .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
+footer.f img{height:28px}
+footer.f p{max-width:62ch}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="w">
+ <a href="#hero" aria-label="Início"><img src="img/logo.svg" alt="Cardoso Trader"></a>
+ <div class="lk"><a href="#hero">Aula grátis</a><a href="#plataforma">Plataforma</a><a href="#ebooks">E-books</a></div>
+ <button id="cartBtn" aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span id="cartN"></span></button>
+</div></nav>
+
+<header id="hero"><div class="w">
+ <span class="eb">Aula grátis · 5 minutos</span>
+ <h1>Aprenda a operar com <span class="g">método</span>.</h1>
+ <p class="sub">Do primeiro candle à gestão de banca, com o Antônio Cardoso Trader.</p>
+ <div class="pw"><div class="frame"><iframe src="aula/index.html" title="Aula para trader iniciante" allow="autoplay; fullscreen"></iframe></div></div>
+ <div class="meta"><span><b>13</b> partes</span><span>Candles, tendências e banca</span><span>Assista com som</span></div>
+</div></header>
+
+
+<section id="plataforma"><div class="w">
+ <div class="hd"><div><span class="eb">Plataforma</span><h2>Tudo em um só lugar.</h2></div><a class="ghost" href="https://app.cardosotrader.com.br" target="_blank" rel="noopener">Acessar a plataforma →</a></div>
+ <div class="bento" id="bento"></div>
+</div></section>
+
+<section id="ebooks"><div class="w">
+ <div class="hd"><div><span class="eb">E-books</span><h2>Estude no seu ritmo.</h2></div></div>
+ <div class="combo" id="combo"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<footer class="f"><div class="w">
+ <img src="img/logo.svg" alt="Cardoso Trader">
+ <p>Conteúdo educacional. Operar no mercado financeiro envolve risco. © 2026 Cardoso Trader</p>
+</div></footer>
+
+<div class="ov" id="ov"></div>
+<div id="dlg" role="dialog" aria-modal="true" aria-labelledby="dT"></div>
+<aside id="drw" aria-label="Carrinho">
+ <header><h3>Carrinho</h3><button class="x" id="drwX" aria-label="Fechar carrinho">✕</button></header>
+ <div id="ci"></div>
+ <footer>
+  <div class="tot"><span>Total</span><b id="tot">R$ 0,00</b></div>
+  <div class="hint" id="hint"></div>
+  <input id="nome" autocomplete="name" placeholder="Seu nome" aria-label="Seu nome">
+  <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Finalizar no WhatsApp</a>
+  <p class="note">Pagamento combinado direto no WhatsApp.</p>
+ </footer>
+</aside>
+
+<script>
+{
+const WHATSAPP='595975598139'; // DDI + DDD + número, só dígitos. Ex.: 5511999999999
+const E=[
+{id:'mapa',t:'Mapa do Trade',img:'capas/e1.jpg',pt:1,pg:114,tag:'Guia completo',p:129,d:'Tendência, zonas e gatilhos em um processo simples e repetível, do contexto à entrada.',b:['Tendência de alta, de baixa e lateral','Candles e padrões no contexto certo','Suportes, resistências e canais','Mais de cem gráficos comentados']},
+{id:'capital',t:'Aprenda a Proteger seu Capital',img:'capas/e2.jpg',pg:20,tag:'Gestão de risco',p:87,d:'As regras de gestão para continuar no jogo nos dias ruins, em opções binárias e Forex.',b:['Exposição diária e valor de entrada','Risco-retorno e trades por dia','Checklist para aplicar hoje']},
+{id:'fibo',t:'Fibonacci no Trading',img:'capas/e3.jpg',pg:11,tag:'Análise técnica',p:47,d:'Retração, Expansão e Extensão Alternada para encontrar entrada e alvo.',b:['Os níveis que importam','Retração para a zona de entrada','Expansão para projetar alvos']},
+{id:'ciclo',t:'O Ciclo do Bitcoin',img:'capas/e6.jpg',pg:13,tag:'Cripto',p:47,d:'Ciclos, liquidez e posicionamento para operar sem tentar adivinhar o topo.',b:['Fases de expansão e contração','Halvings e liquidez global','Posição em vez de previsão']},
+{id:'payroll',t:'Payroll',img:'capas/e4.jpg',pg:10,tag:'Notícias',p:37,d:'Quatro estratégias para antes, durante e depois de um dos dados mais voláteis do mercado.',b:['O relatório e o horário de Brasília','As 4 estratégias do dia do dado','Proteção do capital em cada cenário']},
+{id:'volat',t:'Volatilidade na Queda do Bitcoin',img:'capas/e7.jpg',pg:10,tag:'Cripto',p:37,d:'Por que o Bitcoin cai tão forte e como se posicionar no pânico.',b:['O que sustenta o valor','Por que as quedas são fortes','Zonas de acumulação']},
+{id:'commod',t:'Commodities e o Mercado',img:'capas/e8.jpg',pg:10,tag:'Macro',p:37,d:'Petróleo, ouro, minério e soja na leitura do dia.',b:['O que move cada commodity','Efeito em inflação, juros e moedas','Como usar na leitura do dia']},
+{id:'payret',t:'Payroll e Retração',img:'capas/e5.jpg',pg:9,tag:'Notícias',p:29,d:'A entrada na correção depois do dado, a favor da tendência e com risco definido.',b:['Por que operar a favor da tendência','Onde procurar a retração','Entrada com risco definido']},
+{id:'gta',t:'Efeito GTA 6 no Gráfico',img:'capas/e9.jpg',pg:9,tag:'Ações',p:29,d:'Catalisadores e leitura da Take-Two Interactive em um evento bilionário.',b:['Por que um lançamento mexe com a ação','Datas, adiamentos e vendas','Leitura técnica em vez de torcida']}
+];
+const COMBO={id:'combo',t:'Coleção completa',img:'capas/e1.jpg',p:479};
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const $=id=>document.getElementById(id);
+const I={play:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5l4.5 2.5-4.5 2.5z"/>',chart:'<path d="M3 17l6-6 4 3 8-8"/><path d="M15 6h6v6"/>',book:'<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/>',sheet:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/>',users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-4 3-6 6.5-6s6 2 6.5 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3.3 2.6 3.5 6"/>'};
+const ic=k=>`<svg viewBox="0 0 24 24">${I[k]}</svg>`;
+$('bento').innerHTML=`<div class="tile live"><span class="dot"><i></i>Ao vivo no TikTok</span><div class="big g">19h</div><h3>Live todo dia</h3><p>O mercado lido em tempo real.</p></div>`+
+ [['play','Treinamentos','Aulas em módulos'],['chart','Estratégias','Setups prontos para o gráfico'],['sheet','Planilha','Banca, meta e stop'],['users','Comunidade e quiz','Dúvidas e revisão'],['book','E-books','9 guias em PDF','#ebooks']]
+ .map(([i,t,s,h])=>h?`<a class="tile lnk" href="${h}">${ic(i)}<h3>${t} →</h3><p>${s}</p></a>`:`<div class="tile">${ic(i)}<h3>${t}</h3><p>${s}</p></div>`).join('');
+let cart=[];try{cart=JSON.parse(localStorage.getItem('ct-cart2')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('ct-cart2',JSON.stringify(cart))}catch(e){}};
+const has=id=>cart.includes(id), inC=id=>has(id)||has('combo');
+function render(){
+ $('combo').innerHTML=`<div><h3>Coleção completa</h3><p>Os 9 e-books em um pedido.</p></div><div class="r"><span class="pr" style="font-size:22px">${brl(COMBO.p)}</span><button class="btn" data-add="combo">${has('combo')?'No carrinho ✓':'Adicionar coleção'}</button></div>`;
+ $('grid').innerHTML=E.map(e=>`<article class="pd"><button class="im" data-open="${e.id}" aria-label="Detalhes de ${e.t}"><img ${e.pt?'class="pt"':''} src="${e.img}" alt="Capa do e-book ${e.t}" loading="lazy"></button>
+  <div class="row"><div><h3>${e.t}</h3><div class="mt">${e.tag} · ${e.pg} p.</div></div><span class="pr">${brl(e.p)}</span></div>
+  <button class="add${inC(e.id)?' on':''}" data-add="${e.id}">${inC(e.id)?'No carrinho ✓':'Adicionar'}</button></article>`).join('');
+ const items=has('combo')?[COMBO]:E.filter(e=>has(e.id));
+ $('cartN').textContent=items.length?String(items.length):'';
+ $('ci').innerHTML=items.length?items.map(e=>`<div class="ci"><img src="${e.img}" alt=""><div><b>${e.t}</b><span>${brl(e.p)}</span></div><button data-rm="${e.id}" aria-label="Remover ${e.t}">✕</button></div>`).join(''):'<p class="empty">Seu carrinho está vazio.</p>';
+ const tot=items.reduce((a,e)=>a+e.p,0);$('tot').textContent=brl(tot);
+ const left=E.filter(e=>!has(e.id)).length;
+ $('hint').textContent=!has('combo')&&items.length>=5?`Faltam ${left} para a coleção completa.`:'';
+ const nome=$('nome').value.trim();
+ const msg=`Olá! Quero comprar ${items.length>1?'estes e-books':'este e-book'} do Cardoso Trader:\n\n${items.map(e=>`• ${e.t}${e.id==='combo'?' (os 9 e-books)':''}: ${brl(e.p)}`).join('\n')}\n\nTotal: ${brl(tot)}${nome?`\nNome: ${nome}`:''}`;
+ $('wa').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;$('wa').setAttribute('aria-disabled',items.length?'false':'true');save()}
+function add(id){if(id==='combo')cart=has('combo')?[]:['combo'];else if(has('combo'))return openCart();else cart=has(id)?cart.filter(x=>x!==id):[...cart,id];
+ if(!has('combo')&&E.every(e=>has(e.id)))cart=['combo'];render()}
+function openDlg(id){const e=E.find(x=>x.id===id),d=$('dlg');
+ d.innerHTML=`<button class="x" data-close aria-label="Fechar">✕</button><div class="im"><img src="${e.img}" alt="Capa do e-book ${e.t}"></div><div class="bd"><span class="eb">${e.tag}</span><h3 id="dT">${e.t}</h3><p class="ds">${e.d}</p><ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <div class="ft"><div><span class="pr">${brl(e.p)}</span><div class="mt" style="font-size:13px;color:var(--mute)">PDF · ${e.pg} páginas</div></div><button class="btn" data-buy="${e.id}">${inC(e.id)?'Ver carrinho':'Comprar'}</button></div></div>`;
+ d.classList.add('on');$('ov').classList.add('on');d.querySelector('[data-close]').focus()}
+function close(){$('dlg').classList.remove('on');$('drw').classList.remove('on');$('ov').classList.remove('on')}
+function openCart(){close();render();$('drw').classList.add('on');$('ov').classList.add('on');$('drwX').focus()}
+document.addEventListener('click',ev=>{const t=ev.target.closest('[data-add],[data-open],[data-close],[data-rm],[data-buy]');if(!t)return;const s=t.dataset;
+ if(s.add)add(s.add);else if(s.open)openDlg(s.open);else if('close' in s)close();else if(s.rm){cart=cart.filter(x=>x!==s.rm);render()}
+ else if(s.buy){if(!inC(s.buy))add(s.buy);openCart()}});
+$('cartBtn').onclick=openCart;$('drwX').onclick=close;$('ov').onclick=close;$('nome').oninput=render;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('wa').addEventListener('click',e=>{if($('wa').getAttribute('aria-disabled')==='true')e.preventDefault()});
+render();
+}
+</script>
+</body>
+</html>
